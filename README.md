@@ -6,7 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=F97316&width=480&lines=Agentic+AI+for+real+robots;LLM+agents+%C3%97+ROS+2+%C3%97+MCP;Building+robots+with+my+son+%F0%9F%A4%96" alt="Typing SVG">
 </a>
 
-[Research Assistant at ZHAW InIT](https://www.zhaw.ch/en/about-us/person/johm), CEO of the [Winterthur Robotics Lab](https://winterthur-robotics-lab.ch/en/about) and [part-time MSE student](https://www.zhaw.ch/de/engineering/institute-zentren/init/masterstudium). Robotics is my passion, at work and at home. I am always up for cool robotics projects! 🧡
+[Research Assistant at ZHAW InIT](https://www.zhaw.ch/en/about-us/person/johm), CEO of the [Winterthur Robotics Lab](https://winterthur-robotics-lab.ch/en/about) and [part-time MSE student](https://www.zhaw.ch/de/engineering/institute-zentren/init/masterstudium). Robotics is my passion, at work and at home. 
+I am always up for cool robotics projects! 🧡
 
 <br clear="left">
 
