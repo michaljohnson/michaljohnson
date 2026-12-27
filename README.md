@@ -1,7 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:2F6FD6&height=160&section=header&text=Michal%20Johnson&fontSize=42&fontColor=ffffff)
 
-## Hi, I'm Michal 👋
-
 <a href="https://github.com/michaljohnson">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=F97316&width=480&lines=Agentic+AI+for+real+robots;LLM+agents+%C3%97+ROS+2+%C3%97+MCP;Building+robots+with+my+son+%F0%9F%A4%96" alt="Typing SVG">
 </a>
