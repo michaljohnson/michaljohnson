@@ -1,17 +1,17 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:2F6FD6&height=160&section=header&text=Michal%20Johnson&fontSize=42&fontColor=ffffff)
+
 ## Hi, I'm Michal 👋
-<img src="images/michal.png" alt="Michal Johnson" width="120" align="left" hspace="16">
 
 <a href="https://github.com/michaljohnson">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=F97316&width=520&lines=Agentic+AI+for+real+robots;LLM+agents+%C3%97+ROS+2+%C3%97+MCP;Building+robots+with+my+son+%F0%9F%A4%96" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=F97316&width=480&lines=Agentic+AI+for+real+robots;LLM+agents+%C3%97+ROS+2+%C3%97+MCP;Building+robots+with+my+son+%F0%9F%A4%96" alt="Typing SVG">
 </a>
 
-[Research Assistant at ZHAW InIT](https://www.zhaw.ch/en/about-us/person/johm) and [part-time MSE student](https://www.zhaw.ch/de/engineering/institute-zentren/init/masterstudium). Robotics is my passion, at work and at home. Always up for cool robotics projects!
-[Kids Robot Tank](https://github.com/michaljohnson/kids-robot-tank) 🚜
+[Research Assistant at ZHAW InIT](https://www.zhaw.ch/en/about-us/person/johm), CEO of the [Winterthur Robotics Lab](https://winterthur-robotics-lab.ch/en/about) and [part-time MSE student](https://www.zhaw.ch/de/engineering/institute-zentren/init/masterstudium). Robotics is my passion, at work and at home, like the [Kids Robot Tank](https://github.com/michaljohnson/kids-robot-tank) 🚜 I build with my son. Always up for cool robotics projects!
 
 <br clear="left">
 
-[![Website](https://img.shields.io/badge/Website-michaljohnson.ch-black?style=flat-square)](https://michaljohnson.ch)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-j-963215241)
+[![Website](https://img.shields.io/badge/Website-michaljohnson.ch-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://michaljohnson.ch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-johnson/)
 
 ### 🦾 What I work on
 - **Agentic AI for real robots**: LLM agents on a Summit XL (UR5 + Robotiq) and a [Galaxea R1 Pro](https://galaxea-dynamics.com/) humanoid ([rebound](https://github.com/michaljohnson/rebound) · [skill_based](https://github.com/michaljohnson/skill_based) · [multi_agent](https://github.com/michaljohnson/multi_agent))
