@@ -11,8 +11,7 @@
 <br clear="left">
 
 [![Website](https://img.shields.io/badge/Website-michaljohnson.ch-black?style=flat-square)](https://michaljohnson.ch)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/DEIN-PROFIL)
-[![Mail](https://img.shields.io/badge/Mail-Say_hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:DEINE@MAIL.CH)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-j-963215241)
 
 ### 🦾 What I work on
 - **Agentic AI for real robots**: LLM agents on a Summit XL (UR5 + Robotiq) and a [Galaxea R1 Pro](https://galaxea-dynamics.com/) humanoid ([rebound](https://github.com/michaljohnson/rebound) · [skill_based](https://github.com/michaljohnson/skill_based) · [multi_agent](https://github.com/michaljohnson/multi_agent))
