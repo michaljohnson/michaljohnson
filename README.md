@@ -9,7 +9,3 @@ manipulator. Background in full-stack software engineering; robotics since my ba
 - **Stack:** ROS 2, Nav2, MoveIt, MCP, Python
 
 More about me: **[michaljohnson.ch](https://michaljohnson.ch/)**
-
-### HARLOW
-
-https://github.com/user-attachments/assets/d0629eef-9584-4bb3-8ee8-102197eb9802
