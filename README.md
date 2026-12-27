@@ -15,8 +15,11 @@
 [![Mail](https://img.shields.io/badge/Mail-Say_hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:DEINE@MAIL.CH)
 
 ### 🦾 What I work on
-- **Agentic AI for real robots**: LLM agents on a Summit XL and a [Galaxea R1 Pro](https://galaxea-dynamics.com/) humanoid ([rebound](https://github.com/michaljohnson/rebound))
+- **Agentic AI for real robots**: LLM agents on a Summit XL (UR5 + Robotiq) and a [Galaxea R1 Pro](https://galaxea-dynamics.com/) humanoid ([rebound](https://github.com/michaljohnson/rebound) · [skill_based](https://github.com/michaljohnson/skill_based) · [multi_agent](https://github.com/michaljohnson/multi_agent))
 - **MCP servers for robots**: [perception](https://github.com/michaljohnson/perception_mcp_server) · [navigation](https://github.com/michaljohnson/nav2_mcp_server) · [manipulation](https://github.com/michaljohnson/moveit-mcp-server) · [memory](https://github.com/michaljohnson/memory_mcp_server)
+- **Teaching**: co-teaching the [CAS Physical AI](https://github.com/zhaw-physical-ai/cas-pair) at ZHAW
 
 ### 🛠️ Tech I use
-<img src="https://skillicons.dev/icons?i=ros,py,cpp,docker,linux,arduino,pytorch,git" alt="Tech stack">
+<img src="https://skillicons.dev/icons?i=ros,py,cpp,pytorch,docker,ubuntu,git,arduino,raspberrypi,ts,react,kotlin&perline=12" alt="Tech stack">
+
+**Robotics:** ROS 2 · Nav2 · MoveIt · Gazebo · MCP · LiteLLM
