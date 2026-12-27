@@ -1,11 +1,22 @@
 ## Hi, I'm Michal 👋
+<img src="images/michal.png" alt="Michal Johnson" width="120" align="left" hspace="16">
 
-MSE student at ZHAW, working on **agentic AI for mobile robots**: LLM agents that run a real Summit XL mobile
-manipulator. Background in full-stack software engineering; robotics since my bachelor's thesis.
+<a href="https://github.com/michaljohnson">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=F97316&width=520&lines=Agentic+AI+for+real+robots;LLM+agents+%C3%97+ROS+2+%C3%97+MCP;Building+robots+with+my+son+%F0%9F%A4%96" alt="Typing SVG">
+</a>
 
-- **Now:** [rebound](https://github.com/michaljohnson/rebound): deterministic skills, with a bounded recovery agent when one fails
-- **Thesis:** [skill_based](https://github.com/michaljohnson/skill_based) vs [multi_agent](https://github.com/michaljohnson/multi_agent) on a shared MCP layer
-- **Ongoing, alongside it:** MCP servers for [perception](https://github.com/michaljohnson/perception_mcp_server), [navigation](https://github.com/michaljohnson/nav2_mcp_server), [manipulation](https://github.com/michaljohnson/moveit-mcp-server), [robot I/O](https://github.com/michaljohnson/ros-mcp-server) and [memory](https://github.com/michaljohnson/memory_mcp_server); the [Summit XL stack](https://github.com/michaljohnson/icclab_summit_xl)
-- **Stack:** ROS 2, Nav2, MoveIt, MCP, Python
+[Research Assistant at ZHAW InIT](https://www.zhaw.ch/en/about-us/person/johm) and [part-time MSE student](https://www.zhaw.ch/de/engineering/institute-zentren/init/masterstudium). Robotics is my passion, at work and at home. Always up for cool robotics projects!
+[Kids Robot Tank](https://github.com/michaljohnson/kids-robot-tank) 🚜
 
-More about me: **[michaljohnson.ch](https://michaljohnson.ch/)**
+<br clear="left">
+
+[![Website](https://img.shields.io/badge/Website-michaljohnson.ch-black?style=flat-square)](https://michaljohnson.ch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/DEIN-PROFIL)
+[![Mail](https://img.shields.io/badge/Mail-Say_hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:DEINE@MAIL.CH)
+
+### 🦾 What I work on
+- **Agentic AI for real robots**: LLM agents on a Summit XL and a [Galaxea R1 Pro](https://galaxea-dynamics.com/) humanoid ([rebound](https://github.com/michaljohnson/rebound))
+- **MCP servers for robots**: [perception](https://github.com/michaljohnson/perception_mcp_server) · [navigation](https://github.com/michaljohnson/nav2_mcp_server) · [manipulation](https://github.com/michaljohnson/moveit-mcp-server) · [memory](https://github.com/michaljohnson/memory_mcp_server)
+
+### 🛠️ Tech I use
+<img src="https://skillicons.dev/icons?i=ros,py,cpp,docker,linux,arduino,pytorch,git" alt="Tech stack">
