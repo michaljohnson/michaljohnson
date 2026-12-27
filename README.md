@@ -1,5 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:2F6FD6&height=160&section=header&text=Michal%20Johnson&fontSize=42&fontColor=ffffff)
 
+<img src="michal-hexagon.png" alt="Michal Johnson" width="120" align="left" hspace="16">
+
 <a href="https://github.com/michaljohnson">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=F97316&width=480&lines=Agentic+AI+for+real+robots;LLM+agents+%C3%97+ROS+2+%C3%97+MCP;Building+robots+with+my+son+%F0%9F%A4%96" alt="Typing SVG">
 </a>
@@ -8,8 +10,8 @@
 
 <br clear="left">
 
-[![Website](https://img.shields.io/badge/michaljohnson.ch-F97316?style=flat-square&logo=googlechrome&logoColor=white)](https://michaljohnson.ch)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-johnson/)
+[![Website](https://img.shields.io/badge/Website-michaljohnson.ch-F97316?style=flat-square&logo=googlechrome&logoColor=white)](https://michaljohnson.ch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/michal-johnson/)
 
 ### 🦾 What I work on
 - **Agentic AI for real robots**: LLM agents on a Summit XL (UR5 + Robotiq) and a [Galaxea R1 Pro](https://galaxea-dynamics.com/) humanoid ([rebound](https://github.com/michaljohnson/rebound) · [skill_based](https://github.com/michaljohnson/skill_based) · [multi_agent](https://github.com/michaljohnson/multi_agent))
