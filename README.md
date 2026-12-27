@@ -8,7 +8,7 @@
 
 <br clear="left">
 
-[![Website](https://img.shields.io/badge/Website-michaljohnson.ch-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://michaljohnson.ch)
+[![Website](https://img.shields.io/badge/michaljohnson.ch-F97316?style=flat-square&logo=googlechrome&logoColor=white)](https://michaljohnson.ch)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-johnson/)
 
 ### 🦾 What I work on
